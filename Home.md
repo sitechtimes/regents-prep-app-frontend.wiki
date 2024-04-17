@@ -1,4 +1,4 @@
-Welcome to the regents-prep-app-frontend wiki!
+Welcome to the regents-prep-app-frontend wiki.
 
 This is an introduction to what tools are used, how they should be used, and what documentation should be accessed.
 
