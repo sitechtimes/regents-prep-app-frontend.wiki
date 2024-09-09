@@ -13,27 +13,27 @@ The documentation for the backend can be accessed [here](https://github.com/site
 
 # Extensions
 
-* Jupyter - Microsoft
-* Auto Close Tag - Jun Han
-* Auto Rename Tag - Jun Han
-* Color Highlight - Sergii N
-* HTML Boilerplate - sidthesloth
-* HTML CSS Support - ecmel
-* Image preview - Kiss Tamas
-* isort - Microsoft
-* Jupyter Cell Tags - Microsoft
-* Jupyer Keymap - Microsoft
-* Jupyter Notebook Renderers - Microsoft
-* Jupyter Slide Show - Microsoft
-* Live Server - Ritwick Dey
-* Live Server Preview - negokaz
-* Material Icon Theme - Philipp Kief
-* Open in browser - TechER
-* Outrun hhochart29 
-* Paste and Indent - g3rry
-* Prettier - Code formatter - Prettier
-* Pylance - Microsoft
-* Python - Microsoft
-* Tailwind CSS IntelliSense - Tailwind Labs
-* Vue VSCode Snippets - sarah.drasner
+* Jupyter - **Microsoft**
+* Auto Close Tag - **Jun Han**
+* Auto Rename Tag - **Jun Han**
+* Color Highlight - **Sergii N**
+* HTML Boilerplate - **sidthesloth**
+* HTML CSS Support - **ecmel**
+* Image preview - **Kiss Tamas**
+* isort - **Microsoft**
+* Jupyter Cell Tags - **Microsoft**
+* Jupyer Keymap - **Microsoft**
+* Jupyter Notebook Renderers - **Microsoft**
+* Jupyter Slide Show - **Microsoft**
+* Live Server - **Ritwick Dey**
+* Live Server Preview - **negokaz**
+* Material Icon Theme - **Philipp Kief**
+* Open in browser - **TechER**
+* Outrun - **hhochart29 **
+* Paste and Indent - **g3rry**
+* Prettier - Code formatter - **Prettier**
+* Pylance - **Microsoft**
+* Python - **Microsoft**
+* Tailwind CSS IntelliSense - **Tailwind Labs**
+* Vue VSCode Snippets - **sarah.drasner**
 
