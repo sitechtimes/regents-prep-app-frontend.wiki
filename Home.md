@@ -13,16 +13,16 @@ The documentation for the backend can be accessed [here](https://github.com/site
 
 # Extensions
 
-Jupyter
-Auto Close Tag
-Auto Rename Tag
-Color Highlight Sergii N
-HTML Boilerplate
-HTML CSS Support
-Image preview
-isort
-Jupyter Cell Tags
-Jupyer Keymap
+* Jupyter
+* Auto Close Tag
+* Auto Rename Tag
+* Color Highlight Sergii N
+* HTML Boilerplate
+* HTML CSS Support
+* Image preview
+* isort
+* Jupyter Cell Tags
+* Jupyer Keymap
 Jupyter Notebook Renderers
 Jupyter Slide Show
 Live Server
