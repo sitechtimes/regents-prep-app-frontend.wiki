@@ -10,3 +10,30 @@ The styling is done through [tailwindcss](tailwindcss.com).
 
 The documentation for the backend can be accessed [here](https://github.com/sitechtimes/regents-prep-app-backend/wiki). It is written in Python using the Django framework.
 
+
+# Extensions
+
+Jupyter
+Auto Close Tag
+Auto Rename Tag
+Color Highlight Sergii N
+HTML Boilerplate
+HTML CSS Support
+Image preview
+isort
+Jupyter Cell Tags
+Jupyer Keymap
+Jupyter Notebook Renderers
+Jupyter Slide Show
+Live Server
+Live Server Preview
+Material Icon Theme
+Open in browser
+Outrun hhochart29
+Paste and Indent
+Prettier - Code formatter
+Pylance
+Python 
+Tailwind CSS IntelliSense
+Vue VSCode Snippets
+
