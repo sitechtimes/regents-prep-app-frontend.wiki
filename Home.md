@@ -23,17 +23,17 @@ The documentation for the backend can be accessed [here](https://github.com/site
 * isort
 * Jupyter Cell Tags
 * Jupyer Keymap
-Jupyter Notebook Renderers
-Jupyter Slide Show
-Live Server
-Live Server Preview
-Material Icon Theme
-Open in browser
-Outrun hhochart29
-Paste and Indent
-Prettier - Code formatter
-Pylance
-Python 
-Tailwind CSS IntelliSense
-Vue VSCode Snippets
+* Jupyter Notebook Renderers
+* Jupyter Slide Show
+* Live Server
+* Live Server Preview
+* Material Icon Theme
+* Open in browser
+* Outrun hhochart29
+* Paste and Indent
+* Prettier - Code formatter
+* Pylance
+* Python 
+* Tailwind CSS IntelliSense
+* Vue VSCode Snippets
 
