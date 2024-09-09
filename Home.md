@@ -13,27 +13,27 @@ The documentation for the backend can be accessed [here](https://github.com/site
 
 # Extensions
 
-* Jupyter
-* Auto Close Tag
-* Auto Rename Tag
-* Color Highlight Sergii N
-* HTML Boilerplate
-* HTML CSS Support
-* Image preview
-* isort
-* Jupyter Cell Tags
-* Jupyer Keymap
-* Jupyter Notebook Renderers
-* Jupyter Slide Show
-* Live Server
-* Live Server Preview
-* Material Icon Theme
-* Open in browser
-* Outrun hhochart29
-* Paste and Indent
-* Prettier - Code formatter
-* Pylance
-* Python 
-* Tailwind CSS IntelliSense
-* Vue VSCode Snippets
+* Jupyter - Microsoft
+* Auto Close Tag - Jun Han
+* Auto Rename Tag - Jun Han
+* Color Highlight - Sergii N
+* HTML Boilerplate - sidthesloth
+* HTML CSS Support - ecmel
+* Image preview - Kiss Tamas
+* isort - Microsoft
+* Jupyter Cell Tags - Microsoft
+* Jupyer Keymap - Microsoft
+* Jupyter Notebook Renderers - Microsoft
+* Jupyter Slide Show - Microsoft
+* Live Server - Ritwick Dey
+* Live Server Preview - negokaz
+* Material Icon Theme - Philipp Kief
+* Open in browser - TechER
+* Outrun hhochart29 
+* Paste and Indent - g3rry
+* Prettier - Code formatter - Prettier
+* Pylance - Microsoft
+* Python - Microsoft
+* Tailwind CSS IntelliSense - Tailwind Labs
+* Vue VSCode Snippets - sarah.drasner
 
