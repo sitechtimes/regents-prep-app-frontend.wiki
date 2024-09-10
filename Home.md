@@ -36,4 +36,5 @@ The documentation for the backend can be accessed [here](https://github.com/site
 * Python - **Microsoft**
 * Tailwind CSS IntelliSense - **Tailwind Labs**
 * Vue VSCode Snippets - **sarah.drasner**
+* Tailwind Fold - **Stivo**
 
