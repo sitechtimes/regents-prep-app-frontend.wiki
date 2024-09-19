@@ -13,7 +13,7 @@ The documentation for the backend can be accessed [here](https://github.com/site
 
 # Extensions
 
-(Stylistic extensions such as "Color Highlight" or "Outrun" are not necessary, but are still highly recommended for all frontend members to account for visual consistency across all devices. Utility extensions such as "Vue VSCode Snippets" or "Python" are required).
+(Stylistic extensions such as "Color Highlight" or "Outrun" are not necessary, but are still highly recommended for all frontend members to account for visual consistency across all devices. **_Utility extensions such as "Vue VSCode Snippets" or "Python" are required)._**
 
 * Jupyter - **Microsoft**
 * Auto Close Tag - **Jun Han**
