@@ -1,6 +1,6 @@
 # Welcome to the regents-prep-app-frontend wiki.
 
-This is an introduction to what tools are used, how they should be used, and what documentation should be accessed.
+This wiki contains reference to the documentation for the frameworks, style, backend, and other tools used within the project.
 
 The project is done in Vue Composition API with typescript, and any files such as the state, constants, or other files are built upon typescript. [The typescript to Vue documentation](https://vuejs.org/guide/typescript/composition-api.html) should also be used with this project. 
 
