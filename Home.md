@@ -31,7 +31,7 @@ The documentation for the backend can be accessed [here](https://github.com/site
 * Live Server Preview - **negokaz**
 * Material Icon Theme - **Philipp Kief**
 * Open in browser - **TechER**
-* Outrun - **hhochart29 **
+* Outrun - **hhochart29**
 * Paste and Indent - **g3rry**
 * Prettier - Code formatter - **Prettier**
 * Pylance - **Microsoft**
