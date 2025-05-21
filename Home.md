@@ -6,7 +6,7 @@ The project is done in Vue Composition API with typescript, and any files such a
 
 This project is built on the Nuxt framework, so structuring and routing documentation should be referred to [here](https://nuxt.com/docs/getting-started/routing).
 
-The styling is done through [tailwindcss](https://tailwindcss.com/).
+The styling is done through [tailwindcss](https://tailwindcss.com/). Icons are from [ionicons](https://ionic.io/ionicons).
 
 The documentation for the backend can be accessed [here](https://github.com/sitechtimes/regents-prep-app-backend/wiki). It is written in Python using the Django framework.
 
