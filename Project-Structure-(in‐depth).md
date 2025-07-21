@@ -173,9 +173,109 @@ Used to filter/sort assignments on the [student course][studentCoursePage] and [
 
 * `/Stats`
 
-* #### `AssignmentCard.vue`
+* #### `AssignmentCard.vue (teacher)`
 
-Teacher equivalent of the [student assignment card][https://bigrat.kennethng.dev]
+Teacher equivalent of the [student assignment card][#assignmentcardvue-student].
+
+* #### `CatalogPageNavigationButton.vue`
+
+The back/forward buttons used in the [question catalog][#questioncatalogvue] in the pagination at the bottom.
+
+> \[!WARNING]\
+> These `Catalog` components should probably be in their own folder.
+>
+> The entire question catalog is written pretty badly, a rewrite could be nice.
+
+* #### `CatalogQuestion.vue`
+
+Card for each question in the [question catalog][#questioncatalogvue].
+
+Individual questions can be added/revealed/excluded without affecting the rest of the topic.
+
+For more information about how the question catalog works, see [question catalog][#questioncatalogvue].
+
+* #### `CatalogQuestionButton.vue`
+
+Used for adding/revealing/excluding questions in both individual questions and entire topics.
+
+For more information about how the question catalog works, see [question catalog][#questioncatalogvue].
+
+* #### `CatalogTopic.vue`
+
+Used for the topic selection at the top of the [question catalog][#questioncatalogvue].
+
+* #### `PrintAssignment.vue`
+
+The actual page that is used when printing assignments.
+
+* #### `QuestionCatalog.vue`
+
+The question catalog, which allows teachers to add/reveal/exclude individual questions, or entire topics, to their assignment.
+
+This component is meant to be reusable, but right now it's only used in [create assignment][#create-assignmentvue].
+
+**Adding**:
+  * a question will add that specific question to the assignment. Teachers can then mark it as "guaranteed" or "random".
+  * a topic will add every unexcluded question from that topic to the assignment. Any question that is not individually added will be set to "random".
+    * on the frontend, an added topic will just add the topic ID to the topics array; we're not actually adding every question to the questions array.
+
+For more information on guaranteed and random questions, see [create assignment][#create-assignmentvue].
+
+**Revealing**:
+  * a question will reveal the answer to that specific question. This is used for if the teacher is showing the question catalog to students. Toggling "reveal" on an individual question will override the topic's "reveal" toggle.
+  * a topic will reveal the answer to every question of that topic.
+
+**Excluding** is only available when the topic is added to the assignment. Excluding a question will remove it from the pool of possible questions.
+
+In the user store are the objects `loadedTopics`, `loadedTopicPaths`, and `loadedQuestions`. Once a topic or question is requested, we check if it exists in these objects. If they aren't, they are fetched and added to their respective object by ID. The next time the topic or question is requested, no fetch is required since we already have it in the `loaded` objects.
+
+I forgor how subtopics and topic paths work so good luck with that.
+
+### /Create
+
+* #### `Input.vue`
+
+Used for the assignment field inputs on the [create assignment page][#create-assignmentvue].
+
+### /Stats
+
+* #### `CompletionBar.vue`
+
+The big progress bar on the [teacher assignment stats page][https://bigrat.kennethng.dev].
+
+Shows the number of students that haven't submitted vs have submitted.
+
+* #### `QuestionCard.vue`
+
+Card used in the [questions tab][#questionstabvue].
+
+* #### `QuestionsTab.vue`
+
+The "questions" tab in the [teacher assignment stats page][https://bigrat.kennethng.dev].
+
+Only shows guaranteed questions (I think, don't quote me on that)
+
+Selecting a question will display the full question and answer choices in a modal.
+
+* #### `StudentCard.vue`
+
+Card used in the [students tab][#studentstabvue].
+
+Shows individual student stats.
+
+* #### `StudentsTab.vue`
+
+The "students" tab in the [teacher assignment stats page][https://bigrat.kennethng.dev].
+
+Shows every student and their assignment status.
+
+Selecting a student will display the student's questions and answers in a modal.
+
+## /Course
+
+* #### `ActionButton.vue`
+
+
 
 
 
