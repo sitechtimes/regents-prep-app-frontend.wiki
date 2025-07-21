@@ -68,11 +68,11 @@ The theme toggle button in the top right of the header.
 
 ## /Assignment
 
-* #### `AssignmentCard.vue`
+* #### `AssignmentCard.vue (student)`
 
 The card for each assignment on the [student course][studentCoursePage] and [student todo][studentTodoPage] pages.
 
-This is **NOT** the assignment card on the dashboard cards; those are baked into the dashboard card component.
+This is **NOT** the assignment card on the dashboard cards; those are baked into the [dashboard card component](#dashboardcardvue).
 
 If the assignment is completed, links to the [student assignment stats page][studentAssignmentStatsPage]; if not, to the [student assignment page][studentAssignmentPage].
 
@@ -158,6 +158,24 @@ Not meant to be reusable, just an abstraction. See `Toolbar.vue` for the reusabl
 Emits a function that is a combination of all the filters and sorts from the other components.
 
 Used to filter/sort assignments on the [student course][studentCoursePage] and [student todo][studentTodoPage] pages.
+
+## /Teacher
+
+* `/Assignment`
+
+* `/Course`
+
+* `/Dashboard`
+
+## /Assignment
+
+* `/Create`
+
+* `/Stats`
+
+* #### `AssignmentCard.vue`
+
+Teacher equivalent of the [student assignment card][https://bigrat.kennethng.dev]
 
 
 
