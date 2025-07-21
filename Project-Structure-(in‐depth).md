@@ -1,12 +1,12 @@
 An explanation for every file - **EVERY** file.
 
-## /assets
+# /assets
 
-* #### `how2pr.png`
+* ### `how2pr.png`
 
 Infographic for the README.
 
-* #### `main.css`
+* ### `main.css`
 
 For CSS variables and global styles.
 
@@ -15,13 +15,13 @@ Some styles are specifically for the teacher print page because you can't style 
 > \[!NOTE]\
 > The CSS variables should probably be phased out in favor of tailwind.
 
-## /components
+# /components
 
 * `/student`
 
 * `/teacher`
 
-* #### `AccountSettings.vue`
+* ### `AccountSettings.vue`
 
 The menu dropdown when clicking the user icon in the top right of the header.
 
@@ -30,7 +30,7 @@ Meant for accessing user settings, but we didn't add those so right now it's jus
 > \[!NOTE]\
 > Very unfinished, could use some work. (or delete it if user settings aren't being added)
 
-* #### `FullScreenModal.vue`
+* ### `FullScreenModal.vue`
 
 A reusable template for all full-screen modals.
 
@@ -41,23 +41,23 @@ Width can be overridden with the `:custom-width-class` prop.
 > \[!NOTE]\
 > Additional transition styles can easily be added in the future, but we only have 2 basic ones for now.
 
-* #### `NotFound.vue`
+* ### `NotFound.vue`
 
 Used in the dashboard and course pages for when a nonexistent (or unauthorized) class is requested.
 
 This is different from the catch-all page, which is used for when a nonexistent route is requested.
 
-* #### `ScrolltoTop.vue`
+* ### `ScrolltoTop.vue`
 
 A button that appears when you scroll a fair amount down a page that brings you back to the top. wow who would've guessed
 
 > \[!IMPORTANT]\
 > The `t` in `to` should be capitalized and it's bothering me, but I'm not paid enough to change it
 
-* #### `ToggleTheme.vue`
+* ### `ToggleTheme.vue`
 
 The theme toggle button in the top right of the header.
 
-### /components/student
+## /components/student
 
 * `/Assignment`
