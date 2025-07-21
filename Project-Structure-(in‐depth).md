@@ -70,7 +70,7 @@ The theme toggle button in the top right of the header.
 
 * #### `AssignmentCard.vue (student)`
 
-The card for each assignment on the [student course][studentCoursePage] and [student todo][studentTodoPage] pages.
+The card for each assignment on the [student course](#indexvue-studentcourse) and [student todo](#todovue) pages.
 
 This is **NOT** the assignment card on the dashboard cards; those are baked into the [dashboard card component](#dashboardcardvue).
 
@@ -107,7 +107,7 @@ There should only be unsubmitted assignments, sorted by closest due, including p
 
 * #### `Header.vue (student)`
 
-The header.
+The header. It has a height of `4rem`, so make sure to offset any full-height elements you make by 4rem with a `calc[100dvh-4rem]` or something.
 
 * #### `JoinClass.vue`
 
@@ -157,7 +157,7 @@ Not meant to be reusable, just an abstraction. See `Toolbar.vue` for the reusabl
 
 Emits a function that is a combination of all the filters and sorts from the other components.
 
-Used to filter/sort assignments on the [student course][studentCoursePage] and [student todo][studentTodoPage] pages.
+Used to filter/sort assignments on the [student course](#indexvue-studentcourse) and [student todo](#todovue) pages.
 
 ## /teacher
 
@@ -313,9 +313,313 @@ Teacher equivalent of the [student page link](#pagelinkvue-student).
 
 Teacher equivalent of the [student sidebar](#sidebarvue-student).
 
+# /layouts
+
+* #### `defualt.vue`
+
+Yes
+
+* #### `student.vue`
+
+Shows the student [header](#headervue-student) and [sidebar](#sidebarvue-student).
+
+The header has a height of `4rem`, so make sure to offset any full-height elements you make by 4rem with a `calc[100dvh-4rem]` or something.
+
+* #### `teacher.vue`
+
+Shows the teacher [header](#headervue-teacher) and [sidebar](#sidebarvue-teacher).
+
+The header has a height of `4rem`, so make sure to offset any full-height elements you make by 4rem with a `calc[100dvh-4rem]` or something.
+
+# /middleware
+
+* #### `01.init.global.ts`
+
+If the user is authenticated, redirects them away from login and to their respective dashboard. This is run on every page.
+
+The below only runs once per site visit, at the start:
+  * Attempts to fetch init data.
+  * If the user is unauthenticated and requesting and authenticated route, redirects them to login.
+  * If the user is authenticated and requesting the login page, redirects them to their respective dashboard.
+
+* #### `student-get-course.ts`
+
+Must be added to a route that has a `[courseCode]` parameter.
+
+If the associated course has not been fetched yet, fetches the course and adds it to `studentCourses` and sets it to `studentCurrentCourse`, which can be used on the requested page.
+
+* #### `teacher-get-course.ts`
+
+Teacher equivalent of [student-get-course.ts](#studentgetcoursets).
+
+# /nodeˍmodules
+
+Add a new node module whenever the time has come.
+
+> \[!WARNING]\
+> This is **NOT** the actual node_modules folder, **DO NOT** delete this one.
+>
+> If you delete this, I will sue you from my grave.
+>
+> You will ***NEVER*** delete this, not even from my **COLD**, **DEAD HANDS**.
+
+# /pages
+
+* `/reset-password`
+
+* `/student`
+
+* `/teacher`
+
+* #### `\[error\].vue`
+
+The catch-all route. Bogdan's cat, yoda, resides here, hidden away behind the errors.
+
+Pat yoda. Hold yoda. Cherish yoda. Forfeit all mortal possessions to yoda.
+
+* #### index.vue
+
+The landing page.
+
+* #### login.vue
+
+A login page.
+
+## /reset-password
+
+* `confirm.vue`
+
+Confirmation page for reset password. `uid` and `token` are passed in the route parameter in the reset email.
+
+* `index.vue (reset password)`
+
+A reset password page.
+
+## /student
+
+* `/course/\[courseCode\]`
+
+* #### `dashboard.vue (student)`
+
+Student dashboard page. Displays a dashboard card for each course in `studentCourses`.
+
+Completely original and not inspired by Google Classroom.
+
+* #### `todo.vue`
+
+List of all assignments that the student has for every course the student is in.
+
+Completely original and not inspired by Google Classroom at all.
+
+> \[!NOTE\]
+> Might want to add an infinite scroll to this page as to not request every assignment all at once.
+
+### /student/course
+
+(shortened for brevity)
+
+* `/\[assignmentId\]
+
+* #### `index.vue (student course)`
+
+The student course page. The course is fetched and `studentCurrentCourse` is set in the [`student-get-course.ts`](#studentgetcoursets) middleware.
+
+### /student/course/assignment
+
+(shortened for brevity)
+
+* #### `index.vue (student assignment)`
+
+The page where assignments are done. Should only be 
+
+Student answers are automatically saved every few seconds, and saved again when the user leaves the page.
+
+Time tracking is never paused, even if the user is not on the assignment page. This is to prevent students from leaving the page to stop the timer.
+
+> \[!NOTE\]
+> Should add a middleware that checks if the assignment is completed already, and redirects to assignment stats if it is.
+>
+> Pretty sure we don't have anything like that rn.
+
+* #### `stats.vue`
+
+Shows the question, selected choice, correct choice, and whether or not the choice was correct.
+
+> \[!NOTE\]
+> Should add whether or not to show the correct answer as a toggle option when creating assignments.
+
+## /teacher
+
+* `/course/\[courseCode\]
+
+* #### `create-assignment.vue`
+
+Lets teachers create and print assignments for their classes.
+
+Any courses can be selected, and the assignment will be sent to all of the courses.
+
+If the teacher went to this page from the button on a specific course, that course will be automatically selected and cannot be unselected.
+
+As of now, the assignments that are sent to each course are separate assignments and are not linked to each other.
+
+Assignments are either **static** or **dynamic**.
+
+**Static** assignments (similar to AP Classroom):
+
+  * can be completed in any order; questions can be skipped and gone back to.
+  * are only submitted when all questions are completed.
+  * CANNOT have an attempt limit (because how would that work).
+  * are created by having all questions be set to "guaranteed".
+
+**Dynamic** assignments (similar to DeltaMath):
+
+  * must be completed in the order given.
+  * are submitted on each question.
+  * are created by having either a topic selected or some amount of questions set to "random".
+
+A "guaranteed" question means the question is guaranteed to appear for every student.
+
+A "random" question means the question has a chance to appear for any given student.
+
+When the assignment instances are generated for each student, a random "random" question is chosen until the assignment instance has the number of questions specified in the `numOfQuestions` field. Any topics added will add all of its questions to this pool of questions as "random" questions.
+
+> \[!NOTE\]
+> Should separate create assignment and print assignment into 2 pages, and use the [question catalog component](#questioncatalogvue) for both.
+>
+> Also should add linked assignments.
+
+* #### `dashboard.vue (teacher)`
+
+Teacher equivalent of the [student dashboard page](#dashboardvue-student).
+
+### /teacher/course
+
+(shortened for brevity)
+
+* #### `\[assignmentId\].vue`
+
+Teacher equivalent of the [student assignment stats page](#statsvue).
+
+The questions tab only displays "guaranteed" questions. (I think, don't quote me on that)
+
+* #### `index.vue` (teacher course)
+
+Teacher equivalent of the [student course page](#indexvue-studentcourse).
+
+* #### `roster.vue`
+
+A list of students in the class that allows teachers to remove students if they choose to.
+
+# /public
+
+* `/ui` - a bunch of icons sourced from Ionic's [Ionicons](https://ionic.io/ionicons).
+
+* #### `banner.png`
+
+The banner used in the [README](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/README.md). Made by Bridget.
+
+* #### `landingCat.png`
+
+Unused image, used to be the landing page image before the seagull.
+
+> \[!NOTE\]
+> Should probably delete.
+
+* #### `landingYoda.png`
+
+Bogdan's cat yoda who now resides on the catch-all page.
+
+* #### `seagull.png`
+
+Regents Prep App logo, made by Bridget.
+
+* #### `siths.png`
+
+Unused I think, used to be the app logo.
+
+> \[!NOTE\]
+> Should probably delete.
+
+# /stores
+
+* #### `user.ts`
+
+Everything is stored here.
+
+`_Course` and `_CurrentCourse` refs are set in their respective middlewares.
+
+`loaded_` refs are used in the [question catalog](#questioncatalogvue) for caching fetched questions and topics.
+
+> \[!NOTE\]
+> Should probably separate everything into separate stores.
+
+# /tests
+
+I added tests near the beginning, which was probably not a good idea and in hindsight should not have done.
+
+Tests should be done closer to the end **(which is where the project is right now)**.
+
+Now that most features and finished, **unit** tests and **integration** tests can help managers review PRs faster.
+
+**Unit** tests are used to test individual functions with mock data; **integration** tests are used to check if everything works with everything else.
+
+When/if testing returns to Regents Prep, if someone's PR fails because a test failed due to changes related to the issue, they should update the test so that it matches the new code.
+
+As of now, most tests are deleted, so have fun bringing them back.
+
+# /utils
+
+* `/functions`
+
+* `/types`
+
+* #### `fetch.ts`
+
+A collection of fetch functions that are used in multiple files, so it'd be dumb to repeat the function in both files.
+
+* #### `functions.ts`
+
+  * `changeRouteQuery` - simplifies changing the route query. Read its JSDoc documentation for more details.
+
+* #### `types.ts`
+
+A colletion of interfaces that are used in multiple files, so it'd be dumb to repeat the interface in both files.
+
+## /utils/functions
+
+* #### `fetch.ts`
+
+  * `tryCatch` - takes a promise and returns it as a `Result<Type, Error>`. Read its JSDoc documentation for more details.
+  * `requestEndpoint` - simplifies fetching an endpoint. Read its JSDoc documentation for more details.
+  * `tryRequestEndpoint` - combines `tryCatch` and `requestEndpoint` into one function. Read its JSDoc documentation for more details.
+
+> \[!IMPORTANT\]
+> **USE `tryRequestEndpoint` TO FETCH ENDPOINTS**! Don't reinvent the wheel to fetch an endpoint!
+>
+> Or, more realistically, **don't let ChatGPT reinvent the wheel**!
+
+* #### `formatting.ts`
+
+Read JSDoc documentation for actual documentation.
+
+* #### `parsing.ts`
+
+Read JSDoc documentation for actual documentation.
+
+* #### `studentAssignment.ts`
+
+Read JSDoc documentation for actual documentation.
+
+## /utils/types
+
+Self explanatory. Read JSDoc documentation for actual documentation.
+
+# eslint.config.js
+
+All of the rules have been chosen in order to keep code quality consistent(ly good). **DO NOT** disable the rules just because you're bad at writing code!
 
 
-[studentCoursePage]: https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/course/%5BcourseCode%5D/index.vue
+
 [studentTodoPage]: https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/todo.vue
 [studentAssignmentStatsPage]: https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/course/%5BcourseCode%5D/%5BassignmentId%5D/stats.vue
 [studentAssignmentPage]: https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/course/%5BcourseCode%5D/%5BassignmentId%5D/index.vue
