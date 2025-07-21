@@ -2,11 +2,11 @@ An explanation for every file - **EVERY** file.
 
 # /assets
 
-* ### `how2pr.png`
+* #### `how2pr.png`
 
 Infographic for the README.
 
-* ### `main.css`
+* #### `main.css`
 
 For CSS variables and global styles.
 
@@ -21,7 +21,7 @@ Some styles are specifically for the teacher print page because you can't style 
 
 * `/teacher`
 
-* ### `AccountSettings.vue`
+* #### `AccountSettings.vue`
 
 The menu dropdown when clicking the user icon in the top right of the header.
 
@@ -30,7 +30,7 @@ Meant for accessing user settings, but we didn't add those so right now it's jus
 > \[!NOTE]\
 > Very unfinished, could use some work. (or delete it if user settings aren't being added)
 
-* ### `FullScreenModal.vue`
+* #### `FullScreenModal.vue`
 
 A reusable template for all full-screen modals.
 
@@ -41,20 +41,20 @@ Width can be overridden with the `:custom-width-class` prop.
 > \[!NOTE]\
 > Additional transition styles can easily be added in the future, but we only have 2 basic ones for now.
 
-* ### `NotFound.vue`
+* #### `NotFound.vue`
 
 Used in the dashboard and course pages for when a nonexistent (or unauthorized) class is requested.
 
 This is different from the catch-all page, which is used for when a nonexistent route is requested.
 
-* ### `ScrolltoTop.vue`
+* #### `ScrolltoTop.vue`
 
 A button that appears when you scroll a fair amount down a page that brings you back to the top. wow who would've guessed
 
 > \[!IMPORTANT]\
 > The `t` in `to` should be capitalized and it's bothering me, but I'm not paid enough to change it
 
-* ### `ToggleTheme.vue`
+* #### `ToggleTheme.vue`
 
 The theme toggle button in the top right of the header.
 
@@ -68,7 +68,7 @@ The theme toggle button in the top right of the header.
 
 ## /Assignment
 
-* ### `AssignmentCard.vue`
+* #### `AssignmentCard.vue`
 
 The card for each assignment on the [student course][studentCoursePage] and [student todo][studentTodoPage] pages.
 
@@ -76,20 +76,20 @@ This is **NOT** the assignment card on the dashboard cards; those are baked into
 
 If the assignment is completed, links to the [student assignment stats page][studentAssignmentStatsPage]; if not, to the [student assignment page][studentAssignmentPage].
 
-* ### `DynamicQuestion.vue`
+* #### `DynamicQuestion.vue`
 
 The dynamic question UI, used on the [student assignment page][studentAssignmentPage].
 
 Not meant to be reusable, just an abstraction.
 
-* ### `Sidebar.vue`
+* #### `Sidebar.vue`
 
 The sidebar shown on large screens on the [student assignment page][studentAssignmentPage].
 
 > \[!NOTE]\
 > Kind of useless and unnecessarily buggy, might want to remove in favor of just adding a submit button to static assignments.
 
-* ### `StaticQuestion.vue`
+* #### `StaticQuestion.vue`
 
 The static question UI, used on the [student assignment page][studentAssignmentPage].
 
@@ -99,61 +99,61 @@ Not meant to be reusable, just an abstraction.
 
 * `/Sidebar`
 
-* ### `DashboardCard.vue`
+* #### `DashboardCard.vue`
 
 The card for each course, used on the [student dashboard page][studentDashboardPage].
 
 There should only be unsubmitted assignments, sorted by closest due, including past due assignments.
 
-* ### `Header.vue`
+* #### `Header.vue`
 
 The header.
 
-* ### `JoinClass.vue`
+* #### `JoinClass.vue`
 
 An abstraction for the joining class modal.
 
-## /Dashboard/Sidebar
+### /Sidebar
 
-* ### `CourseLink.vue`
+* #### `CourseLink.vue`
 
 Links used for each course on the sidebar.
 
-* ### `PageLink.vue`
+* #### `PageLink.vue`
 
 Links used for each page on the sidebar.
 
-* ### `Sidebar.vue`
+* #### `Sidebar.vue`
 
 The actual sidebar.
 
 ## /Todo
 
-* ### `ByClass.vue`
+* #### `ByClass.vue`
 
 Emits a function that takes each course in the user store and adds options to filter the given assignments by course.
 
 Not meant to be reusable, just an abstraction. See `Toolbar.vue` for the reusable component.
 
-* ### `Filter.vue`
+* #### `Filter.vue`
 
 Emits a function that filters the given assignments by an assortment of options.
 
 Not meant to be reusable, just an abstraction. See `Toolbar.vue` for the reusable component.
 
-* ### `Search.vue`
+* #### `Search.vue`
 
 Emits a function that filters the given assignments by the user's input.
 
 Not meant to be reusable, just an abstraction. See `Toolbar.vue` for the reusable component.
 
-* ### `Sort.vue`
+* #### `Sort.vue`
 
 Emits a function that sorts the given assignments via an assortment of options.
 
 Not meant to be reusable, just an abstraction. See `Toolbar.vue` for the reusable component.
 
-* ### `Toolbar.vue`
+* #### `Toolbar.vue`
 
 Emits a function that is a combination of all the filters and sorts from the other components.
 
