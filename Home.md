@@ -20,7 +20,7 @@ This is the frontend repo; the backend is [here](https://github.com/sitechtimes/
 
 The frontend is using Nuxt 3, so read the [Nuxt 3 docs](https://nuxt.com/docs/3.x/guide/directory-structure/pages) for an explanation of the Nuxt structure. (Nuxt 3 isn't that old you zoomer)
 
-**Uncomprehensive overview of project structure**: (in-depth explanation of each file later)
+**Uncomprehensive overview of project structure**: (in-depth explanations [here](https://github.com/sitechtimes/regents-prep-app-frontend/wiki/Project-Structure-(in%E2%80%90depth)))
 
 ```sh
 | /assets
