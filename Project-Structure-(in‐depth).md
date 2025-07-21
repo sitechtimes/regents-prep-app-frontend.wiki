@@ -66,7 +66,7 @@ The theme toggle button in the top right of the header.
 
 * `/Todo`
 
-## /Assignment
+## /student/Assignment
 
 * #### `AssignmentCard.vue (student)`
 
@@ -95,7 +95,7 @@ The static question UI, used on the [student assignment page][studentAssignmentP
 
 Not meant to be reusable, just an abstraction.
 
-## /Dashboard
+## /student/Dashboard
 
 * `/Sidebar`
 
@@ -113,7 +113,7 @@ The header.
 
 An abstraction for the joining class modal.
 
-### /Sidebar
+### /student/Dashboard/Sidebar
 
 * #### `CourseLink.vue`
 
@@ -127,7 +127,7 @@ Links used for each page on the sidebar.
 
 The actual sidebar.
 
-## /Todo
+## /student/Todo
 
 * #### `ByClass.vue`
 
@@ -159,7 +159,7 @@ Emits a function that is a combination of all the filters and sorts from the oth
 
 Used to filter/sort assignments on the [student course][studentCoursePage] and [student todo][studentTodoPage] pages.
 
-## /Teacher
+## /teacher
 
 * `/Assignment`
 
@@ -167,7 +167,7 @@ Used to filter/sort assignments on the [student course][studentCoursePage] and [
 
 * `/Dashboard`
 
-## /Assignment
+## /teacher/Assignment
 
 * `/Create`
 
@@ -231,13 +231,13 @@ In the user store are the objects `loadedTopics`, `loadedTopicPaths`, and `loade
 
 I forgor how subtopics and topic paths work so good luck with that.
 
-### /Create
+### /teacher/Assignment/Create
 
 * #### `Input.vue`
 
 Used for the assignment field inputs on the [create assignment page][#create-assignmentvue].
 
-### /Stats
+### /teacher/Assignment/Stats
 
 * #### `CompletionBar.vue`
 
@@ -271,7 +271,7 @@ Shows every student and their assignment status.
 
 Selecting a student will display the student's questions and answers in a modal.
 
-## /Course
+## /teacher/Course
 
 * #### `ActionButton.vue`
 
