@@ -99,13 +99,13 @@ Not meant to be reusable, just an abstraction.
 
 * `/Sidebar`
 
-* #### `DashboardCard.vue`
+* #### `DashboardCard.vue (student)`
 
 The card for each course, used on the [student dashboard page][studentDashboardPage].
 
 There should only be unsubmitted assignments, sorted by closest due, including past due assignments.
 
-* #### `Header.vue`
+* #### `Header.vue (student)`
 
 The header.
 
@@ -115,15 +115,15 @@ An abstraction for the joining class modal.
 
 ### /student/Dashboard/Sidebar
 
-* #### `CourseLink.vue`
+* #### `CourseLink.vue (student)`
 
 Links used for each course on the sidebar.
 
-* #### `PageLink.vue`
+* #### `PageLink.vue (student)`
 
 Links used for each page on the sidebar.
 
-* #### `Sidebar.vue`
+* #### `Sidebar.vue (student)`
 
 The actual sidebar.
 
@@ -275,7 +275,43 @@ Selecting a student will display the student's questions and answers in a modal.
 
 * #### `ActionButton.vue`
 
+Used for the roster, assignment, and delete buttons on the [teacher course page][#indexvue-teachercourse].
 
+* #### `TabButton.vue`
+
+Used for the current/past tab switch on the [teacher course page][#indexvue-teachercourse].
+
+## /teacher/Dashboard
+
+* `/Sidebar`
+
+* #### `CreateClass.vue`
+
+An abstraction of the create class modal.
+
+When the request is made, the `subject` field is turned into a number because that's what the backend wants.
+
+* #### `DashboardCard.vue (teacher)`
+
+Teacher equivalent of the [teacher dashboard card][#dashboardcardvue-student].
+
+* #### `Header.vue (teacher)`
+
+Teacher equivalent of the [student header][#headervue-student].
+
+### /teacher/Dashboard/Sidebar
+
+* #### `CourseLink.vue (teacher)`
+
+Teacher equivalent of the [student course link][#courselinkvue-student].
+
+* #### `PageLink.vue (teacher)`
+
+Teacher equivalent of the [student page link][#pagelinkvue-student].
+
+* #### `Sidebar.vue (teacher)`
+
+Teacher equivalent of the [student sidebar][#sidebarvue-student].
 
 
 
