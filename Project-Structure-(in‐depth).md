@@ -58,6 +58,111 @@ A button that appears when you scroll a fair amount down a page that brings you 
 
 The theme toggle button in the top right of the header.
 
-## /components/student
+## /student
 
 * `/Assignment`
+
+* `/Dashboard`
+
+* `/Todo`
+
+## /Assignment
+
+* ### `AssignmentCard.vue`
+
+The card for each assignment on the [student course][studentCoursePage] and [student todo][studentTodoPage] pages.
+
+This is **NOT** the assignment card on the dashboard cards; those are baked into the dashboard card component.
+
+If the assignment is completed, links to the [student assignment stats page][studentAssignmentStatsPage]; if not, to the [student assignment page][studentAssignmentPage].
+
+* ### `DynamicQuestion.vue`
+
+The dynamic question UI, used on the [student assignment page][studentAssignmentPage].
+
+Not meant to be reusable, just an abstraction.
+
+* ### `Sidebar.vue`
+
+The sidebar shown on large screens on the [student assignment page][studentAssignmentPage].
+
+> \[!NOTE]\
+> Kind of useless and unnecessarily buggy, might want to remove in favor of just adding a submit button to static assignments.
+
+* ### `StaticQuestion.vue`
+
+The static question UI, used on the [student assignment page][studentAssignmentPage].
+
+Not meant to be reusable, just an abstraction.
+
+## /Dashboard
+
+* `/Sidebar`
+
+* ### `DashboardCard.vue`
+
+The card for each course, used on the [student dashboard page][studentDashboardPage].
+
+There should only be unsubmitted assignments, sorted by closest due, including past due assignments.
+
+* ### `Header.vue`
+
+The header.
+
+* ### `JoinClass.vue`
+
+An abstraction for the joining class modal.
+
+## /Dashboard/Sidebar
+
+* ### `CourseLink.vue`
+
+Links used for each course on the sidebar.
+
+* ### `PageLink.vue`
+
+Links used for each page on the sidebar.
+
+* ### `Sidebar.vue`
+
+The actual sidebar.
+
+## /Todo
+
+* ### `ByClass.vue`
+
+Emits a function that takes each course in the user store and adds options to filter the given assignments by course.
+
+Not meant to be reusable, just an abstraction. See `Toolbar.vue` for the reusable component.
+
+* ### `Filter.vue`
+
+Emits a function that filters the given assignments by an assortment of options.
+
+Not meant to be reusable, just an abstraction. See `Toolbar.vue` for the reusable component.
+
+* ### `Search.vue`
+
+Emits a function that filters the given assignments by the user's input.
+
+Not meant to be reusable, just an abstraction. See `Toolbar.vue` for the reusable component.
+
+* ### `Sort.vue`
+
+Emits a function that sorts the given assignments via an assortment of options.
+
+Not meant to be reusable, just an abstraction. See `Toolbar.vue` for the reusable component.
+
+* ### `Toolbar.vue`
+
+Emits a function that is a combination of all the filters and sorts from the other components.
+
+Used to filter/sort assignments on the [student course][studentCoursePage] and [student todo][studentTodoPage] pages.
+
+
+
+[studentCoursePage]: https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/course/%5BcourseCode%5D/index.vue
+[studentTodoPage]: https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/todo.vue
+[studentAssignmentStatsPage]: https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/course/%5BcourseCode%5D/%5BassignmentId%5D/stats.vue
+[studentAssignmentPage]: https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/course/%5BcourseCode%5D/%5BassignmentId%5D/index.vue
+[studentDashboardPage]: https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/dashboard.vue
