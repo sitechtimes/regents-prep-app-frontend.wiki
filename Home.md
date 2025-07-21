@@ -70,4 +70,4 @@ It currently takes 2-3 minutes with our current lack of tests to run, but in the
 
 If all checks are successful, the PR will have a green ✔️ (yay). If not, the PR will have a red ❌ (booooo).
 
-As a lowly CSS monkey, that's all you need to worry about. For managers, check out this page for more in-depth explanations.
+As a lowly CSS monkey, that's all you need to worry about. For managers, check out [this page](https://github.com/sitechtimes/regents-prep-app-frontend/wiki/How-2-Manage-(for-dummies)) for more in-depth explanations.
