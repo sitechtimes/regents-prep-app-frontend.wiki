@@ -23,6 +23,7 @@ The frontend is using Nuxt 3, so read the [Nuxt 3 docs](https://nuxt.com/docs/3.
 **Uncomprehensive overview of project structure**: (in-depth explanations [here](https://github.com/sitechtimes/regents-prep-app-frontend/wiki/Project-Structure-(in%E2%80%90depth)))
 
 ```sh
+| /.github - # CI and issue templates and stuff
 | /assets
 | /components
 |---- /student - # student-side components
@@ -54,3 +55,19 @@ The frontend is using Nuxt 3, so read the [Nuxt 3 docs](https://nuxt.com/docs/3.
 |                # and the place where all the /types types are re-exported
 | tailwind.config.js - # because we're using Tailwind 3
 ```
+
+## GitHub Actions
+
+We use GitHub Actions to make pull requests easier to sift through, similar to how your job application is gonna get sifted through.
+
+When you submit a pull request to dev, automatic checks will start running that check if:
+* all files are formatted with prettier
+* no eslint errors exist
+* no actual typescript errors exist
+* all tests pass
+
+It currently takes 2-3 minutes with our current lack of tests to run, but in the future when/if more tests are added, it'll probably take longer.
+
+If all checks are successful, the PR will have a green ✔️ (yay). If not, the PR will have a red ❌ (booooo).
+
+As a lowly CSS monkey, that's all you need to worry about. For managers, check out this page for more in-depth explanations.
