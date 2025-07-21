@@ -1,0 +1,56 @@
+# Overview
+
+This is a comprehensive guide to how this project works for you children, meant for onboarding.
+
+This is **NOT** instructions for how to run the project - read the [README](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/README.md) for that.
+
+For the only actual documentation in this wiki, check out [Design Language](https://github.com/sitechtimes/regents-prep-app-frontend/wiki/Design-Language).
+
+## What is Regents Prep?
+
+This app is like if DeltaMath and AP Classroom had a child but then they forgot the baby at the hospital.
+
+Teachers create a course (aka class) and assign assignments that they create from a list of actual Regents questions. Students join and begrudgingly do their homework. Etc. Etc.
+
+As of June 2025 we've run a test with Colangelo's physics classes and that's about it.
+
+## Project Structure
+
+This is the frontend repo; the backend is [here](https://github.com/sitechtimes/regents-prep-app-backend) and instructions on how to run it are in its wiki.
+
+The frontend is using Nuxt 3, so read the [Nuxt 3 docs](https://nuxt.com/docs/3.x/guide/directory-structure/pages) for an explanation of the Nuxt structure. (Nuxt 3 isn't that old you zoomer)
+
+**Uncomprehensive overview of project structure**: (in-depth explanation of each file later)
+
+```sh
+| /assets
+| /components
+|---- /student - # student-side components
+|---- /teacher - # teacher-side components
+|---- index - # components for both
+| /layouts
+| /middleware
+|---- 01.init.global.ts - # only runs once, and fetches init data if logged in
+|---- student-get-course.ts - # only used on student pages; fetches the requested course and puts it in user store
+|---- teacher-get-course.ts - # duh
+| /nodeˍmodules - # ⚠️⚠️ VERY IMPORTANT, DO NOT DELETE ⚠️⚠️
+| /pages
+|---- /student - # student-side pages
+|---- /teacher - # teacher-side pages
+| /public
+|---- /ui - # icons
+| /server
+| /stores
+| /tests
+| /utils
+|---- /functions - # global functions, or just functions used in 2 or more files, sorted into folders
+|---- /types - # a collection of badly-named interfaces
+|              # ✨ (only interfaces because we needed extends, remember that types are superior in all ways, don't let anyone tell you otherwise) ✨
+|---- fetch.ts - # some fetch functions that are used in 2 or more files
+|                # and the place where all the /functions/fetch.ts functions are re-exported because nuxt is weird
+|---- functions.ts - # some global functions that don't belong to any /functions folder
+|                    # and the place where all the other functions are re-exported
+|---- types.ts - # some types that don't belong to any /types folder
+|                # and the place where all the /types types are re-exported
+| tailwind.config.js - # because we're using Tailwind 3
+```
