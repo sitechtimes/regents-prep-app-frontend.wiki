@@ -175,11 +175,11 @@ Used to filter/sort assignments on the [student course][studentCoursePage] and [
 
 * #### `AssignmentCard.vue (teacher)`
 
-Teacher equivalent of the [student assignment card][#assignmentcardvue-student].
+Teacher equivalent of the [student assignment card](#assignmentcardvue-student).
 
 * #### `CatalogPageNavigationButton.vue`
 
-The back/forward buttons used in the [question catalog][#questioncatalogvue] in the pagination at the bottom.
+The back/forward buttons used in the [question catalog](#questioncatalogvue) in the pagination at the bottom.
 
 > \[!WARNING]\
 > These `Catalog` components should probably be in their own folder.
@@ -192,17 +192,17 @@ Card for each question in the [question catalog][#questioncatalogvue].
 
 Individual questions can be added/revealed/excluded without affecting the rest of the topic.
 
-For more information about how the question catalog works, see [question catalog][#questioncatalogvue].
+For more information about how the question catalog works, see [question catalog](#questioncatalogvue).
 
 * #### `CatalogQuestionButton.vue`
 
 Used for adding/revealing/excluding questions in both individual questions and entire topics.
 
-For more information about how the question catalog works, see [question catalog][#questioncatalogvue].
+For more information about how the question catalog works, see [question catalog](#questioncatalogvue).
 
 * #### `CatalogTopic.vue`
 
-Used for the topic selection at the top of the [question catalog][#questioncatalogvue].
+Used for the topic selection at the top of the [question catalog](#questioncatalogvue).
 
 * #### `PrintAssignment.vue`
 
@@ -212,14 +212,14 @@ The actual page that is used when printing assignments.
 
 The question catalog, which allows teachers to add/reveal/exclude individual questions, or entire topics, to their assignment.
 
-This component is meant to be reusable, but right now it's only used in [create assignment][#create-assignmentvue].
+This component is meant to be reusable, but right now it's only used in [create assignment](#create-assignmentvue).
 
 **Adding**:
   * a question will add that specific question to the assignment. Teachers can then mark it as "guaranteed" or "random".
   * a topic will add every unexcluded question from that topic to the assignment. Any question that is not individually added will be set to "random".
     * on the frontend, an added topic will just add the topic ID to the topics array; we're not actually adding every question to the questions array.
 
-For more information on guaranteed and random questions, see [create assignment][#create-assignmentvue].
+For more information on guaranteed and random questions, see [create assignment](#create-assignmentvue).
 
 **Revealing**:
   * a question will reveal the answer to that specific question. This is used for if the teacher is showing the question catalog to students. Toggling "reveal" on an individual question will override the topic's "reveal" toggle.
@@ -235,13 +235,13 @@ I forgor how subtopics and topic paths work so good luck with that.
 
 * #### `Input.vue`
 
-Used for the assignment field inputs on the [create assignment page][#create-assignmentvue].
+Used for the assignment field inputs on the [create assignment page](#create-assignmentvue).
 
 ### /teacher/Assignment/Stats
 
 * #### `CompletionBar.vue`
 
-The big progress bar on the [teacher assignment stats page][https://bigrat.kennethng.dev].
+The big progress bar on the [teacher assignment stats page](https://bigrat.kennethng.dev).
 
 Shows the number of students that haven't submitted vs have submitted.
 
@@ -251,7 +251,7 @@ Card used in the [questions tab][#questionstabvue].
 
 * #### `QuestionsTab.vue`
 
-The "questions" tab in the [teacher assignment stats page][https://bigrat.kennethng.dev].
+The "questions" tab in the [teacher assignment stats page](https://bigrat.kennethng.dev).
 
 Only shows guaranteed questions (I think, don't quote me on that)
 
@@ -265,7 +265,7 @@ Shows individual student stats.
 
 * #### `StudentsTab.vue`
 
-The "students" tab in the [teacher assignment stats page][https://bigrat.kennethng.dev].
+The "students" tab in the [teacher assignment stats page](https://bigrat.kennethng.dev).
 
 Shows every student and their assignment status.
 
@@ -275,11 +275,11 @@ Selecting a student will display the student's questions and answers in a modal.
 
 * #### `ActionButton.vue`
 
-Used for the roster, assignment, and delete buttons on the [teacher course page][#indexvue-teachercourse].
+Used for the roster, assignment, and delete buttons on the [teacher course page](#indexvue-teachercourse).
 
 * #### `TabButton.vue`
 
-Used for the current/past tab switch on the [teacher course page][#indexvue-teachercourse].
+Used for the current/past tab switch on the [teacher course page][(#indexvue-teachercourse).
 
 ## /teacher/Dashboard
 
@@ -293,25 +293,25 @@ When the request is made, the `subject` field is turned into a number because th
 
 * #### `DashboardCard.vue (teacher)`
 
-Teacher equivalent of the [teacher dashboard card][#dashboardcardvue-student].
+Teacher equivalent of the [teacher dashboard card](#dashboardcardvue-student).
 
 * #### `Header.vue (teacher)`
 
-Teacher equivalent of the [student header][#headervue-student].
+Teacher equivalent of the [student header](#headervue-student).
 
 ### /teacher/Dashboard/Sidebar
 
 * #### `CourseLink.vue (teacher)`
 
-Teacher equivalent of the [student course link][#courselinkvue-student].
+Teacher equivalent of the [student course link](#courselinkvue-student).
 
 * #### `PageLink.vue (teacher)`
 
-Teacher equivalent of the [student page link][#pagelinkvue-student].
+Teacher equivalent of the [student page link](#pagelinkvue-student).
 
 * #### `Sidebar.vue (teacher)`
 
-Teacher equivalent of the [student sidebar][#sidebarvue-student].
+Teacher equivalent of the [student sidebar](#sidebarvue-student).
 
 
 
