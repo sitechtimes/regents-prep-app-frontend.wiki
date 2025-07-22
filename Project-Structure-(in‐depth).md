@@ -10,7 +10,7 @@ Infographic for the README.
 
 For CSS variables and global styles.
 
-Some styles are specifically for the teacher print page because you can't style it with tailwind.
+Some styles are specifically for the [teacher print page](#printassignmentvue) because you can't style it with tailwind.
 
 > \[!NOTE]\
 > The CSS variables should probably be phased out in favor of tailwind.
@@ -25,7 +25,7 @@ Some styles are specifically for the teacher print page because you can't style 
 
 The menu dropdown when clicking the user icon in the top right of the header.
 
-Meant for accessing [user settings](#accountsettingsvue), but we didn't add those so right now it's just the logout button.
+Meant for accessing user settings, but we didn't add those so right now it's just the logout button.
 
 > \[!NOTE]\
 > Very unfinished, could use some work. (or delete it if user settings aren't being added)
@@ -45,7 +45,7 @@ Width can be overridden with the `:custom-width-class` prop.
 
 Used in the dashboard and course pages for when a nonexistent (or unauthorized) class is requested.
 
-This is different from the [catch-all page](#), which is used for when a nonexistent route is requested.
+This is different from the [catch-all page](#errorvue), which is used for when a nonexistent route is requested.
 
 * #### `ScrolltoTop.vue`
 
@@ -74,24 +74,24 @@ The card for each assignment on the [student course](#indexvue-studentcourse) an
 
 This is **NOT** the assignment card on the dashboard cards; those are baked into the [dashboard card component](#dashboardcardvue).
 
-If the assignment is completed, links to the [student assignment stats page][studentAssignmentStatsPage]; if not, to the [student assignment page][studentAssignmentPage].
+If the assignment is completed, links to the [student assignment stats page](#statsvue); if not, to the [student assignment page](#indexvue-studentassignment).
 
 * #### `DynamicQuestion.vue`
 
-The dynamic question UI, used on the [student assignment page][studentAssignmentPage].
+The dynamic question UI, used on the [student assignment page](#indexvue-studentassignment).
 
 Not meant to be reusable, just an abstraction.
 
 * #### `Sidebar.vue`
 
-The sidebar shown on large screens on the [student assignment page][studentAssignmentPage].
+The sidebar shown on large screens on the [student assignment page](#indexvue-studentassignment).
 
 > \[!NOTE]\
 > Kind of useless and unnecessarily buggy, might want to remove in favor of just adding a submit button to static assignments.
 
 * #### `StaticQuestion.vue`
 
-The static question UI, used on the [student assignment page][studentAssignmentPage].
+The static question UI, used on the [student assignment page](#indexvue-studentassignment).
 
 Not meant to be reusable, just an abstraction.
 
@@ -101,7 +101,7 @@ Not meant to be reusable, just an abstraction.
 
 * #### `DashboardCard.vue` (student)
 
-The card for each course, used on the [student dashboard page][studentDashboardPage].
+The card for each course, used on the [student dashboard page](#dashboardvue-student).
 
 There should only be unsubmitted assignments, sorted by closest due, including past due assignments.
 
@@ -117,11 +117,11 @@ An abstraction for the joining class modal.
 
 * #### `CourseLink.vue` (student)
 
-Links used for each course on the sidebar.
+Links used for each course on the [sidebar](#sidebarvue-student).
 
 * #### `PageLink.vue` (student)
 
-Links used for each page on the sidebar.
+Links used for each page on the [sidebar](#sidebarvue-student).
 
 * #### `Sidebar.vue` (student)
 
@@ -133,25 +133,25 @@ The actual sidebar.
 
 Emits a function that takes each course in the user store and adds options to filter the given assignments by course.
 
-Not meant to be reusable, just an abstraction. See `Toolbar.vue` for the reusable component.
+Not meant to be reusable, just an abstraction. See [`Toolbar.vue`](#toolbarvue) for the reusable component.
 
 * #### `Filter.vue`
 
 Emits a function that filters the given assignments by an assortment of options.
 
-Not meant to be reusable, just an abstraction. See `Toolbar.vue` for the reusable component.
+Not meant to be reusable, just an abstraction. See [`Toolbar.vue`](#toolbarvue) for the reusable component.
 
 * #### `Search.vue`
 
 Emits a function that filters the given assignments by the user's input.
 
-Not meant to be reusable, just an abstraction. See `Toolbar.vue` for the reusable component.
+Not meant to be reusable, just an abstraction. See [`Toolbar.vue`](#toolbarvue) for the reusable component.
 
 * #### `Sort.vue`
 
 Emits a function that sorts the given assignments via an assortment of options.
 
-Not meant to be reusable, just an abstraction. See `Toolbar.vue` for the reusable component.
+Not meant to be reusable, just an abstraction. See [`Toolbar.vue`](#toolbarvue) for the reusable component.
 
 * #### `Toolbar.vue`
 
@@ -241,7 +241,7 @@ Used for the assignment field inputs on the [create assignment page](#create-ass
 
 * #### `CompletionBar.vue`
 
-The big progress bar on the [teacher assignment stats page](https://bigrat.kennethng.dev).
+The big progress bar on the [teacher assignment stats page](indexvue-teacherassignment).
 
 Shows the number of students that haven't submitted vs have submitted.
 
@@ -251,7 +251,7 @@ Card used in the [questions tab][#questionstabvue].
 
 * #### `QuestionsTab.vue`
 
-The "questions" tab in the [teacher assignment stats page](https://bigrat.kennethng.dev).
+The "questions" tab in the [teacher assignment stats page](#assignmentidvue).
 
 Only shows guaranteed questions (I think, don't quote me on that)
 
@@ -259,13 +259,13 @@ Selecting a question will display the full question and answer choices in a moda
 
 * #### `StudentCard.vue`
 
-Card used in the [students tab][#studentstabvue].
+Card used in the [students tab](#studentstabvue).
 
 Shows individual student stats.
 
 * #### `StudentsTab.vue`
 
-The "students" tab in the [teacher assignment stats page](https://bigrat.kennethng.dev).
+The "students" tab in the [teacher assignment stats page](#assignmentidvue).
 
 Shows every student and their assignment status.
 
@@ -293,7 +293,7 @@ When the request is made, the `subject` field is turned into a number because th
 
 * #### `DashboardCard.vue` (teacher)
 
-Teacher equivalent of the [teacher dashboard card](#dashboardcardvue-student).
+Teacher equivalent of the [student dashboard card](#dashboardcardvue-student).
 
 * #### `Header.vue` (teacher)
 
@@ -327,9 +327,7 @@ The header has a height of `4rem`, so make sure to offset any full-height elemen
 
 * #### `teacher.vue`
 
-Shows the teacher [header](#headervue-teacher) and [sidebar](#sidebarvue-teacher).
-
-The header has a height of `4rem`, so make sure to offset any full-height elements you make by 4rem with a `calc[100dvh-4rem]` or something.
+Teacher equivalent of the [student layout](#studentvue).
 
 # /middleware
 
@@ -401,7 +399,7 @@ A reset password page.
 
 * #### `dashboard.vue` (student)
 
-Student dashboard page. Displays a dashboard card for each course in `studentCourses`.
+Student dashboard page. Displays a [dashboard card](#dashboardcardvue-student) for each course in `studentCourses`.
 
 Completely original and not inspired by Google Classroom.
 
@@ -430,7 +428,7 @@ The student course page. The course is fetched and `studentCurrentCourse` is set
 
 * #### `index.vue` (student assignment)
 
-The page where assignments are done. Should only be 
+The page where assignments are done.
 
 Student answers are automatically saved every few seconds, and saved again when the user leaves the page.
 
@@ -527,7 +525,7 @@ Unused image, used to be the landing page image before the seagull.
 
 * #### `landingYoda.png`
 
-Bogdan's cat yoda who now resides on the catch-all page.
+Bogdan's cat yoda who now resides on the [catch-all page](#errorvue).
 
 * #### `seagull.png`
 
