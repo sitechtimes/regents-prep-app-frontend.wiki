@@ -70,28 +70,28 @@ The theme toggle button in the top right of the header.
 
 * #### `AssignmentCard.vue` (student)
 
-The card for each assignment on the [student course](#indexvue-studentcourse) and [student todo](#todovue) pages.
+The card for each assignment on the [student course](#indexvue-student-course) and [student todo](#todovue) pages.
 
-This is **NOT** the assignment card on the dashboard cards; those are baked into the [dashboard card component](#dashboardcardvue).
+This is **NOT** the assignment card on the dashboard cards; those are baked into the [dashboard card component](#dashboardcardvue-student).
 
-If the assignment is completed, links to the [student assignment stats page](#statsvue); if not, to the [student assignment page](#indexvue-studentassignment).
+If the assignment is completed, links to the [student assignment stats page](#statsvue); if not, to the [student assignment page](#indexvue-student-assignment).
 
 * #### `DynamicQuestion.vue`
 
-The dynamic question UI, used on the [student assignment page](#indexvue-studentassignment).
+The dynamic question UI, used on the [student assignment page](#indexvue-student-assignment).
 
 Not meant to be reusable, just an abstraction.
 
 * #### `Sidebar.vue`
 
-The sidebar shown on large screens on the [student assignment page](#indexvue-studentassignment).
+The sidebar shown on large screens on the [student assignment page](#indexvue-student-assignment).
 
 > \[!NOTE]\
 > Kind of useless and unnecessarily buggy, might want to remove in favor of just adding a submit button to static assignments.
 
 * #### `StaticQuestion.vue`
 
-The static question UI, used on the [student assignment page](#indexvue-studentassignment).
+The static question UI, used on the [student assignment page](#indexvue-student-assignment).
 
 Not meant to be reusable, just an abstraction.
 
@@ -157,7 +157,7 @@ Not meant to be reusable, just an abstraction. See [`Toolbar.vue`](#toolbarvue) 
 
 Emits a function that is a combination of all the filters and sorts from the other components.
 
-Used to filter/sort assignments on the [student course](#indexvue-studentcourse) and [student todo](#todovue) pages.
+Used to filter/sort assignments on the [student course](#indexvue-student-course) and [student todo](#todovue) pages.
 
 ## /teacher
 
@@ -241,13 +241,13 @@ Used for the assignment field inputs on the [create assignment page](#create-ass
 
 * #### `CompletionBar.vue`
 
-The big progress bar on the [teacher assignment stats page](indexvue-teacherassignment).
+The big progress bar on the [teacher assignment stats page](#assignmentidvue).
 
 Shows the number of students that haven't submitted vs have submitted.
 
 * #### `QuestionCard.vue`
 
-Card used in the [questions tab][#questionstabvue].
+Card used in the [questions tab](#questionstabvue).
 
 * #### `QuestionsTab.vue`
 
@@ -275,11 +275,11 @@ Selecting a student will display the student's questions and answers in a modal.
 
 * #### `ActionButton.vue`
 
-Used for the roster, assignment, and delete buttons on the [teacher course page](#indexvue-teachercourse).
+Used for the roster, assignment, and delete buttons on the [teacher course page](#indexvue-teacher-course).
 
 * #### `TabButton.vue`
 
-Used for the current/past tab switch on the [teacher course page][(#indexvue-teachercourse).
+Used for the current/past tab switch on the [teacher course page](#indexvue-teacher-course).
 
 ## /teacher/Dashboard
 
@@ -348,7 +348,7 @@ If the associated course has not been fetched yet, fetches the course and adds i
 
 * #### `teacher-get-course.ts`
 
-Teacher equivalent of [student-get-course.ts](#studentgetcoursets).
+Teacher equivalent of [student-get-course.ts](#student-get-coursets).
 
 # /nodeˍmodules
 
@@ -420,7 +420,7 @@ Completely original and not inspired by Google Classroom at all.
 
 * #### `index.vue` (student course)
 
-The student course page. The course is fetched and `studentCurrentCourse` is set in the [`student-get-course.ts`](#studentgetcoursets) middleware.
+The student course page. The course is fetched and `studentCurrentCourse` is set in the [`student-get-course.ts`](#student-get-coursets) middleware.
 
 ### /student/course/assignment
 
@@ -502,7 +502,7 @@ The questions tab only displays "guaranteed" questions. (I think, don't quote me
 
 * #### `index.vue` (teacher course)
 
-Teacher equivalent of the [student course page](#indexvue-studentcourse).
+Teacher equivalent of the [student course page](#indexvue-student-course).
 
 * #### `roster.vue`
 
@@ -615,10 +615,3 @@ Self explanatory. Read JSDoc documentation for actual documentation.
 # eslint.config.js
 
 All of the rules have been chosen in order to keep code quality consistent(ly good). **DO NOT** disable the rules just because you're bad at writing code!
-
-
-
-[studentTodoPage]: https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/todo.vue
-[studentAssignmentStatsPage]: https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/course/%5BcourseCode%5D/%5BassignmentId%5D/stats.vue
-[studentAssignmentPage]: https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/course/%5BcourseCode%5D/%5BassignmentId%5D/index.vue
-[studentDashboardPage]: https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/dashboard.vue
