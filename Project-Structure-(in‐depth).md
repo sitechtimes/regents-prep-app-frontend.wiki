@@ -25,7 +25,7 @@ Some styles are specifically for the teacher print page because you can't style 
 
 The menu dropdown when clicking the user icon in the top right of the header.
 
-Meant for accessing user settings, but we didn't add those so right now it's just the logout button.
+Meant for accessing [user settings](#accountsettingsvue), but we didn't add those so right now it's just the logout button.
 
 > \[!NOTE]\
 > Very unfinished, could use some work. (or delete it if user settings aren't being added)
@@ -45,7 +45,7 @@ Width can be overridden with the `:custom-width-class` prop.
 
 Used in the dashboard and course pages for when a nonexistent (or unauthorized) class is requested.
 
-This is different from the catch-all page, which is used for when a nonexistent route is requested.
+This is different from the [catch-all page](#), which is used for when a nonexistent route is requested.
 
 * #### `ScrolltoTop.vue`
 
@@ -68,7 +68,7 @@ The theme toggle button in the top right of the header.
 
 ## /student/Assignment
 
-* #### `AssignmentCard.vue (student)`
+* #### `AssignmentCard.vue` (student)
 
 The card for each assignment on the [student course](#indexvue-studentcourse) and [student todo](#todovue) pages.
 
@@ -99,13 +99,13 @@ Not meant to be reusable, just an abstraction.
 
 * `/Sidebar`
 
-* #### `DashboardCard.vue (student)`
+* #### `DashboardCard.vue` (student)
 
 The card for each course, used on the [student dashboard page][studentDashboardPage].
 
 There should only be unsubmitted assignments, sorted by closest due, including past due assignments.
 
-* #### `Header.vue (student)`
+* #### `Header.vue` (student)
 
 The header. It has a height of `4rem`, so make sure to offset any full-height elements you make by 4rem with a `calc[100dvh-4rem]` or something.
 
@@ -115,15 +115,15 @@ An abstraction for the joining class modal.
 
 ### /student/Dashboard/Sidebar
 
-* #### `CourseLink.vue (student)`
+* #### `CourseLink.vue` (student)
 
 Links used for each course on the sidebar.
 
-* #### `PageLink.vue (student)`
+* #### `PageLink.vue` (student)
 
 Links used for each page on the sidebar.
 
-* #### `Sidebar.vue (student)`
+* #### `Sidebar.vue` (student)
 
 The actual sidebar.
 
@@ -173,7 +173,7 @@ Used to filter/sort assignments on the [student course](#indexvue-studentcourse)
 
 * `/Stats`
 
-* #### `AssignmentCard.vue (teacher)`
+* #### `AssignmentCard.vue` (teacher)
 
 Teacher equivalent of the [student assignment card](#assignmentcardvue-student).
 
@@ -291,25 +291,25 @@ An abstraction of the create class modal.
 
 When the request is made, the `subject` field is turned into a number because that's what the backend wants.
 
-* #### `DashboardCard.vue (teacher)`
+* #### `DashboardCard.vue` (teacher)
 
 Teacher equivalent of the [teacher dashboard card](#dashboardcardvue-student).
 
-* #### `Header.vue (teacher)`
+* #### `Header.vue` (teacher)
 
 Teacher equivalent of the [student header](#headervue-student).
 
 ### /teacher/Dashboard/Sidebar
 
-* #### `CourseLink.vue (teacher)`
+* #### `CourseLink.vue` (teacher)
 
 Teacher equivalent of the [student course link](#courselinkvue-student).
 
-* #### `PageLink.vue (teacher)`
+* #### `PageLink.vue` (teacher)
 
 Teacher equivalent of the [student page link](#pagelinkvue-student).
 
-* #### `Sidebar.vue (teacher)`
+* #### `Sidebar.vue` (teacher)
 
 Teacher equivalent of the [student sidebar](#sidebarvue-student).
 
@@ -371,17 +371,17 @@ Add a new node module whenever the time has come.
 
 * `/teacher`
 
-* #### `\[error\].vue`
+* #### `[error].vue`
 
 The catch-all route. Bogdan's cat, yoda, resides here, hidden away behind the errors.
 
 Pat yoda. Hold yoda. Cherish yoda. Forfeit all mortal possessions to yoda.
 
-* #### index.vue
+* #### `index.vue`
 
 The landing page.
 
-* #### login.vue
+* #### `login.vue`
 
 A login page.
 
@@ -391,15 +391,15 @@ A login page.
 
 Confirmation page for reset password. `uid` and `token` are passed in the route parameter in the reset email.
 
-* `index.vue (reset password)`
+* `index.vue` (reset password)
 
 A reset password page.
 
 ## /student
 
-* `/course/\[courseCode\]`
+* `/course/[courseCode]`
 
-* #### `dashboard.vue (student)`
+* #### `dashboard.vue` (student)
 
 Student dashboard page. Displays a dashboard card for each course in `studentCourses`.
 
@@ -418,9 +418,9 @@ Completely original and not inspired by Google Classroom at all.
 
 (shortened for brevity)
 
-* `/\[assignmentId\]
+* `/[assignmentId]`
 
-* #### `index.vue (student course)`
+* #### `index.vue` (student course)
 
 The student course page. The course is fetched and `studentCurrentCourse` is set in the [`student-get-course.ts`](#studentgetcoursets) middleware.
 
@@ -428,7 +428,7 @@ The student course page. The course is fetched and `studentCurrentCourse` is set
 
 (shortened for brevity)
 
-* #### `index.vue (student assignment)`
+* #### `index.vue` (student assignment)
 
 The page where assignments are done. Should only be 
 
@@ -450,7 +450,7 @@ Shows the question, selected choice, correct choice, and whether or not the choi
 
 ## /teacher
 
-* `/course/\[courseCode\]
+* `/course/[courseCode]`
 
 * #### `create-assignment.vue`
 
@@ -488,7 +488,7 @@ When the assignment instances are generated for each student, a random "random" 
 >
 > Also should add linked assignments.
 
-* #### `dashboard.vue (teacher)`
+* #### `dashboard.vue` (teacher)
 
 Teacher equivalent of the [student dashboard page](#dashboardvue-student).
 
@@ -496,7 +496,7 @@ Teacher equivalent of the [student dashboard page](#dashboardvue-student).
 
 (shortened for brevity)
 
-* #### `\[assignmentId\].vue`
+* #### `[assignmentId].vue`
 
 Teacher equivalent of the [student assignment stats page](#statsvue).
 
