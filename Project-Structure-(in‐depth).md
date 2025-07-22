@@ -389,21 +389,21 @@ A login page.
 
 Confirmation page for reset password. `uid` and `token` are passed in the route parameter in the reset email.
 
-* `index.vue` (reset password)
+* [`index.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/reset-password/index.vue) (reset password)
 
 A reset password page.
 
-## /pages/student
+## [/pages/student](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/pages/student)
 
-* `/course/[courseCode]`
+* [`/course/[courseCode]`](#studentcourse)
 
-* #### `dashboard.vue` (student)
+* #### [`dashboard.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/dashboard.vue) (student)
 
 Student dashboard page. Displays a [dashboard card](#dashboardcardvue-student) for each course in `studentCourses`.
 
 Completely original and not inspired by Google Classroom.
 
-* #### `todo.vue`
+* #### [`todo.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/todo.vue)
 
 List of all assignments that the student has for every course the student is in.
 
@@ -412,21 +412,21 @@ Completely original and not inspired by Google Classroom at all.
 > \[!NOTE\]
 > Might want to add an infinite scroll to this page as to not request every assignment all at once.
 
-### /student/course
+### [/student/course](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/pages/student/course/%5BcourseCode%5D)
 
 (shortened for brevity)
 
-* `/[assignmentId]`
+* [`/[assignmentId]`](#studentcourseassignment)
 
-* #### `index.vue` (student course)
+* #### [`index.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/course/%5BcourseCode%5D/index.vue) (student course)
 
 The student course page. The course is fetched and `studentCurrentCourse` is set in the [`student-get-course.ts`](#student-get-coursets) middleware.
 
-### /student/course/assignment
+### [/student/course/assignment](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/pages/student/course/%5BcourseCode%5D/%5BassignmentId%5D)
 
 (shortened for brevity)
 
-* #### `index.vue` (student assignment)
+* #### [`index.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/course/%5BcourseCode%5D/%5BassignmentId%5D/index.vue) (student assignment)
 
 The page where assignments are done.
 
@@ -439,18 +439,18 @@ Time tracking is never paused, even if the user is not on the assignment page. T
 >
 > Pretty sure we don't have anything like that rn.
 
-* #### `stats.vue`
+* #### [`stats.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/student/course/%5BcourseCode%5D/%5BassignmentId%5D/stats.vue)
 
 Shows the question, selected choice, correct choice, and whether or not the choice was correct.
 
 > \[!NOTE\]
 > Should add whether or not to show the correct answer as a toggle option when creating assignments.
 
-## /pages/teacher
+## [/pages/teacher](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/teacher)
 
-* `/course/[courseCode]`
+* [`/course/[courseCode]`](#teachercourse)
 
-* #### `create-assignment.vue`
+* #### [`create-assignment.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/teacher/create-assignment.vue)
 
 Lets teachers create and print assignments for their classes.
 
@@ -486,61 +486,61 @@ When the assignment instances are generated for each student, a random "random" 
 >
 > Also should add linked assignments.
 
-* #### `dashboard.vue` (teacher)
+* #### [`dashboard.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/teacher/dashboard.vue) (teacher)
 
 Teacher equivalent of the [student dashboard page](#dashboardvue-student).
 
-### /teacher/course
+### [/teacher/course](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/pages/teacher/course/%5BcourseId%5D)
 
 (shortened for brevity)
 
-* #### `[assignmentId].vue`
+* #### [`[assignmentId].vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/teacher/course/%5BcourseId%5D/%5BassignmentId%5D.vue)
 
 Teacher equivalent of the [student assignment stats page](#statsvue).
 
 The questions tab only displays "guaranteed" questions. (I think, don't quote me on that)
 
-* #### `index.vue` (teacher course)
+* #### [`index.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/teacher/course/%5BcourseId%5D/index.vue) (teacher course)
 
 Teacher equivalent of the [student course page](#indexvue-student-course).
 
-* #### `roster.vue`
+* #### [`roster.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/teacher/course/%5BcourseId%5D/roster.vue)
 
 A list of students in the class that allows teachers to remove students if they choose to.
 
-# /public
+# [/public](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/public)
 
-* `/ui` - a bunch of icons sourced from Ionic's [Ionicons](https://ionic.io/ionicons).
+* [`/ui`](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/public/ui) - a bunch of icons sourced from Ionic's [Ionicons](https://ionic.io/ionicons).
 
-* #### `banner.png`
+* #### [`banner.png`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/public/banner.png)
 
 The banner used in the [README](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/README.md). Made by Bridget.
 
-* #### `landingCat.png`
+* #### [`landingCat.png`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/public/landingCat.png)
 
 Unused image, used to be the landing page image before the seagull.
 
 > \[!NOTE\]
 > Should probably delete.
 
-* #### `landingYoda.png`
+* #### [`landingYoda.png`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/public/landingYoda.png)
 
 Bogdan's cat yoda who now resides on the [catch-all page](#errorvue).
 
-* #### `seagull.png`
+* #### [`seagull.png`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/public/seagull.png)
 
 Regents Prep App logo, made by Bridget.
 
-* #### `siths.png`
+* #### [`siths.png`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/public/siths.png)
 
 Unused I think, used to be the app logo.
 
 > \[!NOTE\]
 > Should probably delete.
 
-# /stores
+# [/stores](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/stores)
 
-* #### `user.ts`
+* #### [`user.ts`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/stores/user.ts)
 
 Everything is stored here.
 
@@ -551,7 +551,7 @@ Everything is stored here.
 > \[!NOTE\]
 > Should probably separate everything into separate stores.
 
-# /tests
+# [/tests](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/tests)
 
 I added tests near the beginning, which was probably not a good idea and in hindsight should not have done.
 
@@ -565,27 +565,27 @@ When/if testing returns to Regents Prep, if someone's PR fails because a test fa
 
 As of now, most tests are deleted, so have fun bringing them back.
 
-# /utils
+# [/utils](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/utils)
 
-* `/functions`
+* [`/functions`](#utilsfunctions)
 
-* `/types`
+* [`/types`](#utilstypes)
 
-* #### `fetch.ts`
+* #### [`fetch.ts`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/utils/fetch.ts)
 
 A collection of fetch functions that are used in multiple files, so it'd be dumb to repeat the function in both files.
 
-* #### `functions.ts`
+* #### [`functions.ts`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/utils/functions.ts)
 
   * `changeRouteQuery` - simplifies changing the route query. Read its JSDoc documentation for more details.
 
-* #### `types.ts`
+* #### [`types.ts`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/utils/types.ts)
 
 A colletion of interfaces that are used in multiple files, so it'd be dumb to repeat the interface in both files.
 
-## /utils/functions
+## [/utils/functions](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/utils/functions)
 
-* #### `fetch.ts`
+* #### [`fetch.ts`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/utils/functions/fetch.ts)
 
   * `tryCatch` - takes a promise and returns it as a `Result<Type, Error>`. Read its JSDoc documentation for more details.
   * `requestEndpoint` - simplifies fetching an endpoint. Read its JSDoc documentation for more details.
@@ -596,22 +596,22 @@ A colletion of interfaces that are used in multiple files, so it'd be dumb to re
 >
 > Or, more realistically, **don't let ChatGPT reinvent the wheel**!
 
-* #### `formatting.ts`
+* #### [`formatting.ts`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/utils/functions/formatting.ts)
 
 Read JSDoc documentation for actual documentation.
 
-* #### `parsing.ts`
+* #### [`parsing.ts`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/utils/functions/parsing.ts)
 
 Read JSDoc documentation for actual documentation.
 
-* #### `studentAssignment.ts`
+* #### [`studentAssignment.ts`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/utils/functions/studentAssignment.ts)
 
 Read JSDoc documentation for actual documentation.
 
-## /utils/types
+## [/utils/types](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/utils/types)
 
 Self explanatory. Read JSDoc documentation for actual documentation.
 
-# eslint.config.js
+# [eslint.config.js](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/eslint.config.js)
 
 All of the rules have been chosen in order to keep code quality consistent(ly good). **DO NOT** disable the rules just because you're bad at writing code!
