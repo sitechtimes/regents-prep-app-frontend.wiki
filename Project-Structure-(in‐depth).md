@@ -1,12 +1,12 @@
 An explanation for every file - **EVERY** file.
 
-# /assets
+# [/assets](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/assets)
 
-* #### `how2pr.png`
+* #### [`how2pr.png`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/assets/how2pr.png)
 
-Infographic for the README.
+Infographic for the [README](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/README.md).
 
-* #### `main.css`
+* #### [`main.css`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/assets/main.css)
 
 For CSS variables and global styles.
 
@@ -15,13 +15,13 @@ Some styles are specifically for the [teacher print page](#printassignmentvue) b
 > \[!NOTE]\
 > The CSS variables should probably be phased out in favor of tailwind.
 
-# /components
+# [/components](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/components)
 
-* `/student`
+* [`/student`](#componentsstudent)
 
-* `/teacher`
+* [`/teacher`](#componentsteacher)
 
-* #### `AccountSettings.vue`
+* #### [`AccountSettings.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/AccountSettings.vue)
 
 The menu dropdown when clicking the user icon in the top right of the header.
 
@@ -30,7 +30,7 @@ Meant for accessing user settings, but we didn't add those so right now it's jus
 > \[!NOTE]\
 > Very unfinished, could use some work. (or delete it if user settings aren't being added)
 
-* #### `FullScreenModal.vue`
+* #### [`FullScreenModal.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/FullScreenModal.vue)
 
 A reusable template for all full-screen modals.
 
@@ -41,34 +41,34 @@ Width can be overridden with the `:custom-width-class` prop.
 > \[!NOTE]\
 > Additional transition styles can easily be added in the future, but we only have 2 basic ones for now.
 
-* #### `NotFound.vue`
+* #### [`NotFound.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/NotFound.vue)
 
 Used in the dashboard and course pages for when a nonexistent (or unauthorized) class is requested.
 
 This is different from the [catch-all page](#errorvue), which is used for when a nonexistent route is requested.
 
-* #### `ScrolltoTop.vue`
+* #### [`ScrolltoTop.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/ScrolltoTop.vue)
 
 A button that appears when you scroll a fair amount down a page that brings you back to the top. wow who would've guessed
 
 > \[!IMPORTANT]\
 > The `t` in `to` should be capitalized and it's bothering me, but I'm not paid enough to change it
 
-* #### `ToggleTheme.vue`
+* #### [`ToggleTheme.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/ToggleTheme.vue)
 
 The theme toggle button in the top right of the header.
 
-## /student
+## [/components/student](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/components/student)
 
-* `/Assignment`
+* [`/Assignment`](#studentassignment)
 
-* `/Dashboard`
+* [`/Dashboard`](#studentdashboard)
 
-* `/Todo`
+* [`/Todo`](#studenttodo)
 
-## /student/Assignment
+## [/student/Assignment](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/components/student/Assignment)
 
-* #### `AssignmentCard.vue` (student)
+* #### [`AssignmentCard.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Assignment/AssignmentCard.vue) (student)
 
 The card for each assignment on the [student course](#indexvue-student-course) and [student todo](#todovue) pages.
 
@@ -76,108 +76,108 @@ This is **NOT** the assignment card on the dashboard cards; those are baked into
 
 If the assignment is completed, links to the [student assignment stats page](#statsvue); if not, to the [student assignment page](#indexvue-student-assignment).
 
-* #### `DynamicQuestion.vue`
+* #### [`DynamicQuestion.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Assignment/DynamicQuestion.vue)
 
 The dynamic question UI, used on the [student assignment page](#indexvue-student-assignment).
 
 Not meant to be reusable, just an abstraction.
 
-* #### `Sidebar.vue`
+* #### [`Sidebar.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Assignment/Sidebar.vue)
 
 The sidebar shown on large screens on the [student assignment page](#indexvue-student-assignment).
 
 > \[!NOTE]\
 > Kind of useless and unnecessarily buggy, might want to remove in favor of just adding a submit button to static assignments.
 
-* #### `StaticQuestion.vue`
+* #### [`StaticQuestion.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Assignment/StaticQuestion.vue)
 
 The static question UI, used on the [student assignment page](#indexvue-student-assignment).
 
 Not meant to be reusable, just an abstraction.
 
-## /student/Dashboard
+## [/student/Dashboard](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/components/student/Dashboard)
 
-* `/Sidebar`
+* [`/Sidebar`](#studentdashboardsidebar)
 
-* #### `DashboardCard.vue` (student)
+* #### [`DashboardCard.vue`]](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Dashboard/DashboardCard.vue) (student)
 
 The card for each course, used on the [student dashboard page](#dashboardvue-student).
 
 There should only be unsubmitted assignments, sorted by closest due, including past due assignments.
 
-* #### `Header.vue` (student)
+* #### [`Header.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Dashboard/Header.vue) (student)
 
 The header. It has a height of `4rem`, so make sure to offset any full-height elements you make by 4rem with a `calc[100dvh-4rem]` or something.
 
-* #### `JoinClass.vue`
+* #### [`JoinClass.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Dashboard/JoinClass.vue)
 
 An abstraction for the joining class modal.
 
-### /student/Dashboard/Sidebar
+### [/student/Dashboard/Sidebar](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/components/student/Dashboard/Sidebar)
 
-* #### `CourseLink.vue` (student)
+* #### [`CourseLink.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Dashboard/Sidebar/CourseLink.vue) (student)
 
 Links used for each course on the [sidebar](#sidebarvue-student).
 
-* #### `PageLink.vue` (student)
+* #### [`PageLink.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Dashboard/Sidebar/PageLink.vue) (student)
 
 Links used for each page on the [sidebar](#sidebarvue-student).
 
-* #### `Sidebar.vue` (student)
+* #### [`Sidebar.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Dashboard/Sidebar/Sidebar.vue) (student)
 
 The actual sidebar.
 
-## /student/Todo
+## [/student/Todo](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/components/student/Todo)
 
-* #### `ByClass.vue`
+* #### [`ByClass.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Todo/ByClass.vue)
 
 Emits a function that takes each course in the user store and adds options to filter the given assignments by course.
 
 Not meant to be reusable, just an abstraction. See [`Toolbar.vue`](#toolbarvue) for the reusable component.
 
-* #### `Filter.vue`
+* #### [`Filter.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Todo/Filter.vue)
 
 Emits a function that filters the given assignments by an assortment of options.
 
 Not meant to be reusable, just an abstraction. See [`Toolbar.vue`](#toolbarvue) for the reusable component.
 
-* #### `Search.vue`
+* #### [`Search.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Todo/Search.vue)
 
 Emits a function that filters the given assignments by the user's input.
 
 Not meant to be reusable, just an abstraction. See [`Toolbar.vue`](#toolbarvue) for the reusable component.
 
-* #### `Sort.vue`
+* #### [`Sort.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Todo/Sort.vue)
 
 Emits a function that sorts the given assignments via an assortment of options.
 
 Not meant to be reusable, just an abstraction. See [`Toolbar.vue`](#toolbarvue) for the reusable component.
 
-* #### `Toolbar.vue`
+* #### [`Toolbar.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Todo/Toolbar.vue)
 
 Emits a function that is a combination of all the filters and sorts from the other components.
 
 Used to filter/sort assignments on the [student course](#indexvue-student-course) and [student todo](#todovue) pages.
 
-## /teacher
+## [/components/teacher](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/components/teacher)
 
-* `/Assignment`
+* [`/Assignment`](#teacherassignment)
 
-* `/Course`
+* [`/Course`](#teachercourse)
 
-* `/Dashboard`
+* [`/Dashboard`](#teacherdashboard)
 
-## /teacher/Assignment
+## [/teacher/Assignment](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Assignment)
 
-* `/Create`
+* [`/Create`](#teacherassignmentcreate)
 
-* `/Stats`
+* [`/Stats`](#teacherassignmentstats)
 
-* #### `AssignmentCard.vue` (teacher)
+* #### [`AssignmentCard.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Assignment/AssignmentCard.vue) (teacher)
 
 Teacher equivalent of the [student assignment card](#assignmentcardvue-student).
 
-* #### `CatalogPageNavigationButton.vue`
+* #### [`CatalogPageNavigationButton.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Assignment/CatalogPageNavigationButton.vue)
 
 The back/forward buttons used in the [question catalog](#questioncatalogvue) in the pagination at the bottom.
 
@@ -186,7 +186,7 @@ The back/forward buttons used in the [question catalog](#questioncatalogvue) in 
 >
 > The entire question catalog is written pretty badly, a rewrite could be nice.
 
-* #### `CatalogQuestion.vue`
+* #### [`CatalogQuestion.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Assignment/CatalogQuestion.vue)
 
 Card for each question in the [question catalog][#questioncatalogvue].
 
@@ -194,21 +194,21 @@ Individual questions can be added/revealed/excluded without affecting the rest o
 
 For more information about how the question catalog works, see [question catalog](#questioncatalogvue).
 
-* #### `CatalogQuestionButton.vue`
+* #### [`CatalogQuestionButton.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Assignment/CatalogQuestionButton.vue)
 
 Used for adding/revealing/excluding questions in both individual questions and entire topics.
 
 For more information about how the question catalog works, see [question catalog](#questioncatalogvue).
 
-* #### `CatalogTopic.vue`
+* #### [`CatalogTopic.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Assignment/CatalogTopic.vue)
 
 Used for the topic selection at the top of the [question catalog](#questioncatalogvue).
 
-* #### `PrintAssignment.vue`
+* #### [`PrintAssignment.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Assignment/PrintAssignment.vue)
 
 The actual page that is used when printing assignments.
 
-* #### `QuestionCatalog.vue`
+* #### [`QuestionCatalog.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Assignment/QuestionCatalog.vue)
 
 The question catalog, which allows teachers to add/reveal/exclude individual questions, or entire topics, to their assignment.
 
@@ -231,25 +231,25 @@ In the user store are the objects `loadedTopics`, `loadedTopicPaths`, and `loade
 
 I forgor how subtopics and topic paths work so good luck with that.
 
-### /teacher/Assignment/Create
+### [/teacher/Assignment/Create](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/components/teacher/Assignment/Create)
 
-* #### `Input.vue`
+* #### [`Input.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Assignment/Create/Input.vue)
 
 Used for the assignment field inputs on the [create assignment page](#create-assignmentvue).
 
-### /teacher/Assignment/Stats
+### [/teacher/Assignment/Stats](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/components/teacher/Assignment/Stats)
 
-* #### `CompletionBar.vue`
+* #### [`CompletionBar.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Assignment/Stats/CompletionBar.vue)
 
 The big progress bar on the [teacher assignment stats page](#assignmentidvue).
 
 Shows the number of students that haven't submitted vs have submitted.
 
-* #### `QuestionCard.vue`
+* #### [`QuestionCard.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Assignment/Stats/QuestionCard.vue)
 
 Card used in the [questions tab](#questionstabvue).
 
-* #### `QuestionsTab.vue`
+* #### [`QuestionsTab.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Assignment/Stats/QuestionsTab.vue)
 
 The "questions" tab in the [teacher assignment stats page](#assignmentidvue).
 
@@ -257,13 +257,13 @@ Only shows guaranteed questions (I think, don't quote me on that)
 
 Selecting a question will display the full question and answer choices in a modal.
 
-* #### `StudentCard.vue`
+* #### [`StudentCard.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Assignment/Stats/StudentCard.vue)
 
 Card used in the [students tab](#studentstabvue).
 
 Shows individual student stats.
 
-* #### `StudentsTab.vue`
+* #### [`StudentsTab.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Assignment/Stats/StudentsTab.vue)
 
 The "students" tab in the [teacher assignment stats page](#assignmentidvue).
 
@@ -271,67 +271,67 @@ Shows every student and their assignment status.
 
 Selecting a student will display the student's questions and answers in a modal.
 
-## /teacher/Course
+## [/teacher/Course](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/components/teacher/Course)
 
-* #### `ActionButton.vue`
+* #### [`ActionButton.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Course/ActionButton.vue)
 
 Used for the roster, assignment, and delete buttons on the [teacher course page](#indexvue-teacher-course).
 
-* #### `TabButton.vue`
+* #### [`TabButton.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Course/TabButton.vue)
 
 Used for the current/past tab switch on the [teacher course page](#indexvue-teacher-course).
 
-## /teacher/Dashboard
+## [/teacher/Dashboard](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/components/teacher/Dashboard)
 
-* `/Sidebar`
+* [`/Sidebar`](#teacherdashboardsidebar)
 
-* #### `CreateClass.vue`
+* #### [`CreateClass.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Dashboard/CreateClass.vue)
 
 An abstraction of the create class modal.
 
 When the request is made, the `subject` field is turned into a number because that's what the backend wants.
 
-* #### `DashboardCard.vue` (teacher)
+* #### [`DashboardCard.vue`]](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Dashboard/DashboardCard.vue) (teacher)
 
 Teacher equivalent of the [student dashboard card](#dashboardcardvue-student).
 
-* #### `Header.vue` (teacher)
+* #### [`Header.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Dashboard/Header.vue) (teacher)
 
 Teacher equivalent of the [student header](#headervue-student).
 
-### /teacher/Dashboard/Sidebar
+### [/teacher/Dashboard/Sidebar](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/components/teacher/Dashboard/Sidebar)
 
-* #### `CourseLink.vue` (teacher)
+* #### [`CourseLink.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Dashboard/Sidebar/CourseLink.vue) (teacher)
 
 Teacher equivalent of the [student course link](#courselinkvue-student).
 
-* #### `PageLink.vue` (teacher)
+* #### [`PageLink.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Dashboard/Sidebar/PageLink.vue) (teacher)
 
 Teacher equivalent of the [student page link](#pagelinkvue-student).
 
-* #### `Sidebar.vue` (teacher)
+* #### [`Sidebar.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Dashboard/Sidebar/Sidebar.vue) (teacher)
 
 Teacher equivalent of the [student sidebar](#sidebarvue-student).
 
-# /layouts
+# [/layouts](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/layouts)
 
-* #### `defualt.vue`
+* #### [`defualt.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/layouts/default.vue)
 
 Yes
 
-* #### `student.vue`
+* #### [`student.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/layouts/student.vue)
 
 Shows the student [header](#headervue-student) and [sidebar](#sidebarvue-student).
 
 The header has a height of `4rem`, so make sure to offset any full-height elements you make by 4rem with a `calc[100dvh-4rem]` or something.
 
-* #### `teacher.vue`
+* #### [`teacher.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/layouts/teacher.vue)
 
 Teacher equivalent of the [student layout](#studentvue).
 
-# /middleware
+# [/middleware](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/middleware)
 
-* #### `01.init.global.ts`
+* #### [`01.init.global.ts`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/middleware/01.init.global.ts)
 
 If the user is authenticated, redirects them away from login and to their respective dashboard. This is run on every page.
 
@@ -340,17 +340,17 @@ The below only runs once per site visit, at the start:
   * If the user is unauthenticated and requesting and authenticated route, redirects them to login.
   * If the user is authenticated and requesting the login page, redirects them to their respective dashboard.
 
-* #### `student-get-course.ts`
+* #### [`student-get-course.ts`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/middleware/student-get-course.ts)
 
 Must be added to a route that has a `[courseCode]` parameter.
 
 If the associated course has not been fetched yet, fetches the course and adds it to `studentCourses` and sets it to `studentCurrentCourse`, which can be used on the requested page.
 
-* #### `teacher-get-course.ts`
+* #### [`teacher-get-course.ts`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/middleware/teacher-get-course.ts)
 
 Teacher equivalent of [student-get-course.ts](#student-get-coursets).
 
-# /nodeˍmodules
+# [/nodeˍmodules](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/nodeˍmodules)
 
 Add a new node module whenever the time has come.
 
@@ -361,31 +361,31 @@ Add a new node module whenever the time has come.
 >
 > You will ***NEVER*** delete this, not even from my **COLD**, **DEAD HANDS**.
 
-# /pages
+# [/pages](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/pages)
 
-* `/reset-password`
+* [`/reset-password`](#pagesresetpassword)
 
-* `/student`
+* [`/student`](#pagesstudent)
 
-* `/teacher`
+* [`/teacher`](#pagesteacher)
 
-* #### `[error].vue`
+* #### [`[...error].vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/%5B...error%5D.vue)
 
 The catch-all route. Bogdan's cat, yoda, resides here, hidden away behind the errors.
 
 Pat yoda. Hold yoda. Cherish yoda. Forfeit all mortal possessions to yoda.
 
-* #### `index.vue`
+* #### [`index.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/index.vue)
 
 The landing page.
 
-* #### `login.vue`
+* #### [`login.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/login.vue)
 
 A login page.
 
-## /reset-password
+## [/reset-password](https://github.com/sitechtimes/regents-prep-app-frontend/tree/dev/pages/reset-password)
 
-* `confirm.vue`
+* [`confirm.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/pages/reset-password/confirm.vue)
 
 Confirmation page for reset password. `uid` and `token` are passed in the route parameter in the reset email.
 
@@ -393,7 +393,7 @@ Confirmation page for reset password. `uid` and `token` are passed in the route 
 
 A reset password page.
 
-## /student
+## /pages/student
 
 * `/course/[courseCode]`
 
@@ -446,7 +446,7 @@ Shows the question, selected choice, correct choice, and whether or not the choi
 > \[!NOTE\]
 > Should add whether or not to show the correct answer as a toggle option when creating assignments.
 
-## /teacher
+## /pages/teacher
 
 * `/course/[courseCode]`
 
