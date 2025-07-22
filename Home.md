@@ -22,20 +22,20 @@ As of June 2025 we've run a test with Colangelo's physics classes and that's abo
 
 * Assignments are either **static** or **dynamic**.
 
-  **Static** assignments:
+  **Static** assignments (similar to AP Classroom):
     * can be completed in any order; questions can be skipped and gone back to.
     * are only submitted when all questions are completed.
     * CANNOT have an attempt limit (because how would that work).
     * are created by having all questions be set to "guaranteed".
 
-  **Dynamic** assignments:
+  **Dynamic** assignments (similar to DeltaMath):
     * must be completed in the order given.
     * are submitted on each question.
     * are created by having either a topic selected or some amount of questions set to "random".
 
 ## Folder Structure
 
-This is the frontend repo; the backend is [here](https://github.com/sitechtimes/regents-prep-app-backend) and instructions on how to run it are in its wiki.
+This is the frontend repo; the backend is [here](https://github.com/sitechtimes/regents-prep-app-backend) and instructions on how to run it are in [its wiki](https://github.com/sitechtimes/regents-prep-app-backend/wiki).
 
 The frontend is using Nuxt 3, so read the [Nuxt 3 docs](https://nuxt.com/docs/3.x/guide/directory-structure/pages) for an explanation of the Nuxt structure. (Nuxt 3 isn't that old you zoomer)
 
