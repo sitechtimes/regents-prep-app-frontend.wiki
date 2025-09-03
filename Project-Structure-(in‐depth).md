@@ -99,7 +99,7 @@ Not meant to be reusable, just an abstraction.
 
 * [`/Sidebar`](#studentdashboardsidebar)
 
-* #### [`DashboardCard.vue`]](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Dashboard/DashboardCard.vue) (student)
+* #### [`DashboardCard.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/student/Dashboard/DashboardCard.vue) (student)
 
 The card for each course, used on the [student dashboard page](#dashboardvue-student).
 
@@ -291,7 +291,7 @@ An abstraction of the create class modal.
 
 When the request is made, the `subject` field is turned into a number because that's what the backend wants.
 
-* #### [`DashboardCard.vue`]](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Dashboard/DashboardCard.vue) (teacher)
+* #### [`DashboardCard.vue`](https://github.com/sitechtimes/regents-prep-app-frontend/blob/dev/components/teacher/Dashboard/DashboardCard.vue) (teacher)
 
 Teacher equivalent of the [student dashboard card](#dashboardcardvue-student).
 
